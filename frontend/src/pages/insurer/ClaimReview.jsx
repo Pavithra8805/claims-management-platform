@@ -122,7 +122,7 @@ export default function ClaimReview() {
             {claim.documentPath && (
               <div style={{ background: 'var(--bg-card)', border: '1px solid var(--border)', borderRadius: 'var(--radius-lg)', padding: 24 }}>
                 <h3 style={{ fontSize: 16, fontWeight: 700, marginBottom: 16 }}>Supporting Document</h3>
-                <a href={`http://localhost:3001${claim.documentPath}`} target="_blank" rel="noopener noreferrer" className="doc-link">
+                <a href={`${import.meta.env.VITE_API_URL || 'http://localhost:3001'}${claim.documentPath}`} target="_blank" rel="noopener noreferrer" className="doc-link">
                   <FileDown size={16} />
                   {claim.documentName || 'View Document'}
                 </a>
