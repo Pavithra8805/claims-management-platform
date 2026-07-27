@@ -64,6 +64,7 @@ export default function PatientDashboard() {
               </button>
             </div>
           ) : (
+            <div className="table-scroll">
             <table>
               <thead>
                 <tr>
@@ -102,6 +103,7 @@ export default function PatientDashboard() {
                 ))}
               </tbody>
             </table>
+            </div>
           )}
         </div>
       </main>

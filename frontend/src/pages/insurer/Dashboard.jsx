@@ -93,6 +93,7 @@ export default function InsurerDashboard() {
               <p>Try adjusting your filters</p>
             </div>
           ) : (
+            <div className="table-scroll">
             <table>
               <thead>
                 <tr>
@@ -139,6 +140,7 @@ export default function InsurerDashboard() {
                 ))}
               </tbody>
             </table>
+            </div>
           )}
         </div>
       </main>

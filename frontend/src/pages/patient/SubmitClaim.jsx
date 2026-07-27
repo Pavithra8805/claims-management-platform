@@ -101,7 +101,7 @@ export default function SubmitClaim() {
                 onDragLeave={() => setDragOver(false)}
                 onDrop={handleDrop}
               >
-                <input id="claim-doc" type="file" accept=".pdf,.jpg,.jpeg,.png,.doc,.docx" onChange={e => setFile(e.target.files[0])} />
+                <input id="claim-doc" type="file" accept=".pdf,.jpg,.jpeg,.png,.doc,.docx" onChange={e => setFile(e.target.files[0])} style={{ display: 'none' }} />
                 {file ? (
                   <>
                     <CheckCircle size={28} color="var(--success)" style={{ margin: '0 auto 8px' }} />
